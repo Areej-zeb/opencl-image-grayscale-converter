@@ -1,0 +1,107 @@
+# Compiled Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Build directory
+build/
+build/*
+!build/.gitkeep
+
+# Object files in src
+src/*.o
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel binary cache (if generated)
+*.bin
+
+# Output images (generated grayscale images)
+output/
+output/*
+!output/.gitkeep
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Core dumps
+core
+core.*
+
+# Large dataset (if you don't want to commit)
+data/ISIC_2020_Test_Input/*.jpg
+data/ISIC_2020_Test_Input/*.jpeg
+# Keep the attribution and license files
+!data/ISIC_2020_Test_Input/ATTRIBUTION.txt
+!data/ISIC_2020_Test_Input/LICENSE.txt
+
+# Backup files
+*.bak
+*.backup
+
+# Profiling data
+*.gcda
+*.gcno
+gmon.out
+perf.data
+perf.data.old
+
+# CMake (if used in future)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Tags files
+tags
+TAGS
+.tags
+.TAGS
+
+# Clang tools
+compile_commands.json
+.clangd/
+.cache/

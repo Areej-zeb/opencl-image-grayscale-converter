@@ -1,0 +1,78 @@
+# ============================================================
+#  ISIC 2020 – OpenCL Grayscale Converter
+#  Requirements File (Environment + Dependencies)
+#  For Assignment 3 – High Performance Computing
+# ============================================================
+
+# -------------------------
+# Operating System
+# -------------------------
+Ubuntu 22.04+ (WSL2 Recommended)
+Linux kernel 5.x or later
+
+# -------------------------
+# System Packages (apt)
+# -------------------------
+build-essential
+ocl-icd-opencl-dev
+clinfo
+libjpeg-dev         # Only required if not using stb_image
+libpng-dev          # Optional (if PNGs later needed)
+make
+
+# -------------------------
+# OpenCL Runtime
+# -------------------------
+OpenCL 1.2+ platform and device support
+CPU OpenCL Driver (e.g., POCL, Intel OpenCL CPU Runtime)
+
+# Verify installation:
+# clinfo | grep -i "Device"
+
+# -------------------------
+# Header-only Libraries (included in project)
+# -------------------------
+stb_image.h
+stb_image_write.h
+
+# These files must be placed in:
+#   src/
+# or
+#   include/
+# and compiled directly with the project.
+# No installation needed.
+
+# -------------------------
+# Project Structure Required
+# -------------------------
+src/            # All C source files
+kernels/        # OpenCL kernel (.cl) files
+build/          # Compiled output binaries
+data/           # ISIC 2020 Test images (input)
+output/         # Generated grayscale images (output)
+scripts/        # Helper scripts (dataset download, batch run)
+docs/           # Report, requirements, sample images
+
+# -------------------------
+# Build Instructions
+# -------------------------
+# In WSL terminal:
+#   make clean
+#   make all
+
+# -------------------------
+# Run Instructions
+# -------------------------
+# Convert entire dataset:
+#   ./scripts/run_all.sh
+
+# Or manually:
+#   ./build/grayscale_converter --input data/ISIC_2020_Test_JPEG --output output/
+
+# -------------------------
+# Notes
+# -------------------------
+# - OpenCL kernel file must be named grayscale.cl and located in kernels/
+# - Ensure WSL has access to enough memory for large-batch image processing
+# - CPU OpenCL is sufficient for this assignment
+# - No C++ or other languages allowed (C only)
